@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  height: 100vh;
+}
+
+.app {
+  text-align: center;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.75);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: 20px auto;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.error {
+  color: red;
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+}
+
+.card-footer {
+  margin-top: 20px;
+}
+
+.card-footer button {
+  padding: 12px 23px;
+  background-color: #1e3c72;
+  background: linear-gradient(to right, #2a5298, #1e3c72);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card-footer button:hover {
+  background-color: #45a049;
+}
+
+.loader {
+  margin: 20px auto;
+  width: 50px;
+  height: 50px;
+  border: 6px solid #e0e0e0;
+  border-top: 6px solid #4caf50;
+  border-radius: 50%;
+  animation: spinnerRotate 1s linear infinite;
+}
+
+@keyframes spinnerRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.search-button {
+  background-color: #1e3c72;
+  background: linear-gradient(to right, #2a5298, #1e3c72);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* css for dark mode  */
+.app.dark {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+.app.dark .card {
+  background: #1f2933;
+  color: white;
+}
+
+.app.dark input {
+  background: #374151;
+  color: white;
+  border: 1px solid #555;
+}
+.app.dark .card-footer button {
+  background: linear-gradient(to right, #141e30, #243b55);
+}
+.dark-toggle {
+  margin-bottom: 20px;
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600; 
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 15px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  input {
+    max-width: 100%;
+  }
+}
